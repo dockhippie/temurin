@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/ubuntu:22.04-arm@sha256:fcac029e43d842b81de320b6137471ac8c7138e9d06aa1e0fe2bc5c66835e8f8
+FROM ghcr.io/dockhippie/ubuntu:22.04-arm@sha256:35ebe0deb680efeaeb2dfa95ee1b27e83bf36a28766ab491b0a0b42bd4a9dd18
 
 WORKDIR /srv/app
 
